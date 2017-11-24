@@ -1,6 +1,6 @@
 # Grouped-Device Plugin
 
-A simple Indigo plugin to demonstrate the creation of grouped devices.
+## A simple Indigo plugin to demonstrate the creation of grouped devices.
 
 This plugin is a simple example of one way to programmatically create grouped devices within an Indigo plugin. The instructions are simple.
 
